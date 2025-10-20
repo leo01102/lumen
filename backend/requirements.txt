@@ -9,7 +9,7 @@ pydantic
 python-multipart
 
 # dependencias resueltas manualmente
-moviepy==1.0.3
+moviepy==2.2.1
 tensorflow
 opencv-contrib-python
 
@@ -26,5 +26,5 @@ pydub
 
 # API SDKs externos
 groq
-deepgram-sdk==2.12.0
+deepgram-sdk==5.1.0
 edge-tts
