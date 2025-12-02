@@ -13,6 +13,13 @@ Este repositorio contiene una aplicación moderna y desacoplada, compuesta por u
 
 ---
 
+## 📄 Paper Académico y Cita
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17784112.svg)](https://doi.org/10.5281/zenodo.17784112)
+
+Este proyecto fue formalmente documentado y presentado como un *conference paper* en el **XXIII Encuentro Informático Riojano (EILAR 2025)**. El trabajo está disponible de forma permanente en Zenodo, donde puedes encontrar la información completa para su citación en diferentes formatos (BibTeX, APA, IEEE, etc.).
+
+---
+
 ## 🚀 Cómo Empezar
 
 Para poner en marcha el proyecto, necesitas configurar y ejecutar tanto el backend como el frontend por separado.
