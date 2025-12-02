@@ -52,7 +52,7 @@ export default function HeroSection() {
               </Link>
 
               <Link
-                href="https://github.com/leo01102/lumen-ai"
+                href="https://github.com/leo01102/lumen"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full sm:w-auto"

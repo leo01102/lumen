@@ -1,7 +1,7 @@
 # Lumen: Un Asistente con IA Emocional Multimodal
 
-[![Estado del Proyecto](https://img.shields.io/badge/estado-en%20desarrollo-green.svg)](https://github.com/leo01102/Lumen)
-[![Licencia](https://img.shields.io/badge/licencia-MIT-blue.svg)](LICENSE)
+[![Project Status](https://img.shields.io/badge/status-prototype-blue.svg)](https://github.com/leo01102/lumen)
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 **Lumen es un asistente de IA conversacional full-stack que ofrece apoyo empático a través de una interfaz de voz, enriqueciendo la interacción con análisis emocional de rostro y tono de voz en tiempo real.**
 
@@ -34,23 +34,23 @@ Para poner en marcha el proyecto, necesitas configurar y ejecutar tanto el backe
 
 Para comprender a fondo el funcionamiento interno del proyecto, la arquitectura y las decisiones de diseño, consulta la documentación centralizada:
 
-- **[Arquitectura y Stack Tecnológico (`docs/01_arquitectura_y_stack.md`)](./docs/01_arquitectura_y_stack.md)**
+- **Arquitectura y Stack Tecnológico [(`docs/01_arquitectura_y_stack.md`)](./docs/01_arquitectura_y_stack.md)**
 
   > Una visión general de la arquitectura cliente-servidor y las tecnologías utilizadas en el frontend y el backend.
 
-- **[Flujo de Datos de una Interacción (`docs/02_flujo_de_datos.md`)](./docs/02_flujo_de_datos.md)**
+- **Flujo de Datos de una Interacción [(`docs/02_flujo_de_datos.md`)](./docs/02_flujo_de_datos.md)**
 
   > Un desglose paso a paso de lo que ocurre cuando un usuario habla con Lumen.
 
-- **[Detalles del Backend (`docs/03_backend.md`)](./docs/03_backend.md)**
+- **Detalles del Backend [(`docs/03_backend.md`)](./docs/03_backend.md)**
 
   > Información sobre la API, el procesamiento de audio, la lógica de IA y la seguridad.
 
-- **[Detalles del Frontend (`docs/04_frontend.md`)](./docs/04_frontend.md)**
+- **Detalles del Frontend [(`docs/04_frontend.md`)](./docs/04_frontend.md)**
 
   > Información sobre el análisis facial en el cliente, la gestión de estado y la estructura de componentes.
 
-- **[Esquema de la Base de Datos (`docs/05_base_de_datos.md`)](./docs/05_base_de_datos.md)**
+- **Esquema de la Base de Datos [(`docs/05_base_de_datos.md`)](./docs/05_base_de_datos.md)**
   > Descripción detallada de las tablas, columnas y el sistema de cifrado.
 
 ---
